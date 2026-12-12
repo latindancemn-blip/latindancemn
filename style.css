@@ -711,6 +711,35 @@ button, input, select, textarea {
     margin-bottom: 24px;
     flex-grow: 1;
 }
+.dance-team-description {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    line-height: 1.55;
+    flex-grow: 1;
+}
+.dance-team-subheading {
+    font-family: var(--font-headers);
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    color: var(--accent-gold);
+    margin-top: 4px;
+}
+.dance-team-description p {
+    margin: 0;
+}
+.dance-team-description strong {
+    color: var(--text-light);
+}
+.dance-team-divider {
+    border: none;
+    border-top: 1px solid var(--glass-border);
+    margin: 6px 0;
+}
 .class-details {
     list-style: none;
     padding: 0;

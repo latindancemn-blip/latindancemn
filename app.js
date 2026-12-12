@@ -109,7 +109,7 @@ Please let me know once the dates and registration are confirmed. Thank you!`;
                 messageInput.value = `Hi Priscila! I would love to join your upcoming Forró Dance Workshop at Sabathani Community Center. Please let me know the details!`;
             } else if (className.includes('Dance Team') || className.includes('Performance')) {
                 selectInquiry.value = 'dance-team';
-                messageInput.value = `Hi Priscila! I'm interested in joining the Performance Dance Teams. Please send me details and info for the upcoming Zoom meeting!`;
+                messageInput.value = `Hi Priscila! I'm interested in joining the Latin Dance MN Performance Team. Please send me more details!`;
             } else if (className.includes('October') || className.includes('Beginners')) {
                 selectInquiry.value = 'class-signup';
                 messageInput.value = `Hi Priscila! I would love to sign up for Samba Dance Foundations for Beginners starting October 7, 2026 (Wednesdays at 7:30 PM - 8:30 PM at Studio 305, Center for Performing Arts). Please let me know the registration and payment details!`;
